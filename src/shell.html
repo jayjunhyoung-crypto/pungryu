@@ -2,7 +2,7 @@
 <html lang="ko">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no">
+<meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no,viewport-fit=cover">
 <title>풍류(風流)</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -88,7 +88,7 @@ input{font-family:inherit}
 #chatbox input{flex:1;height:40px;border-radius:12px;border:1px solid var(--gold);background:rgba(14,12,20,.94);color:var(--hanji);padding:0 12px;font-size:15px;outline:none;-webkit-user-select:text;user-select:text}
 #chatbox button{height:40px;padding:0 14px;border-radius:12px;background:var(--red)}
 
-#toast{position:absolute;left:50%;top:18%;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:6px;pointer-events:none}
+#toast{position:absolute;left:50%;top:33%;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:6px;pointer-events:none}
 #toast div{background:rgba(14,12,20,.86);border:1px solid var(--line);border-radius:12px;padding:7px 14px;font-size:14px;animation:tin .25s ease;white-space:nowrap}
 @keyframes tin{from{opacity:0;transform:translateY(8px)}}
 #feed{position:absolute;right:10px;bottom:80px;display:flex;flex-direction:column;align-items:flex-end;gap:3px;pointer-events:none}
@@ -297,6 +297,7 @@ body.touch.short #pots{bottom:150px}
 </style>
 </head>
 <body>
+<div id="safeProbe" style="position:fixed;left:0;top:0;width:0;height:0;padding:env(safe-area-inset-top,0px) env(safe-area-inset-right,0px) env(safe-area-inset-bottom,0px) env(safe-area-inset-left,0px);visibility:hidden;pointer-events:none"></div>
 <div id="stage">
   <canvas id="cv"></canvas>
   <div id="ui">
